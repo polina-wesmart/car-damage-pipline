@@ -1,0 +1,7 @@
+runs/
+*.pt
+*.pth
+*.onnx
+.idea/
+__pycache__/
+.venv/
